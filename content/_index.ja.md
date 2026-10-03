@@ -24,22 +24,24 @@ E-mail: koishi+at+kurims.kyoto-u.ac.jp
 <details style="margin-bottom: 40px;">
 <summary><span style="font-size: 1.3em; font-weight: bold;">過去の講演</span></summary>
 
-- 2026/6/11, Convergence rate estimates for semigroups and heat kernels associated with resistance forms, 招待講演, 数理研月例セミナー, 数理解析研究所．
+- 2026/8/19, Convergence rate estimates for semigroups and heat kernels associated with resistance forms, [確率論ヤングサマーセミナー](https://sites.google.com/view/yss2026), いこいの村はりま．
+
+- 2026/7/3, 複雑な空間上の確率過程の収束スピードについて, ポスター, 理学共創イノベーションコンソーシアム, 京都大学.
+
+- 2026/6/11, Convergence rate estimates for semigroups and heat kernels associated with resistance forms, 数理研月例セミナー, 数理解析研究所．
 
 - 2026/3/3, Convergence rate estimates for semigroups and heat kernels associated with resistance forms, [確率論早春セミナー](https://sites.google.com/view/prob-ess2025), 京都産業大学．
 
 - 2025/8/6, Killing of stochastic process associated with resistance form, [確率論ヤングサマーセミナー](https://sites.google.com/view/probability-yss/%E3%83%9B%E3%83%BC%E3%83%A0/2025%E5%B9%B4%E5%BA%A6), おおむたハイツ．
 
-- 2026/7/3, 複雑な空間上の確率過程の収束スピードについて, ポスター, 理学共創イノベーションコンソーシアム, 京都大学.
 
 </details>
 
 <details style="margin-bottom: 40px;">
 <summary><span style="font-size: 1.3em; font-weight: bold;">今後の講演</span></summary>
 
-- 2026/8, Convergence rate estimates for semigroups and heat kernels associated with resistance forms, [確率論ヤングサマーセミナー](https://sites.google.com/view/yss2026), いこいの村はりま．
 
-- 2026/10, Convergence rate estimates for semigroups and heat kernels associated with resistance forms, 招待講演, [大規模相互作用系の確率解析](https://sites.google.com/view/workshop-salsis/home/2026), 東京大学．
+- 2026/10/27, Quantitative homogenization of one-dimensional random walks, 招待講演, [大規模相互作用系の確率解析](https://sites.google.com/view/workshop-salsis/home/2026), 東京大学．
 
 - 2026/11/2，Convergence rate estimates for semigroups and heat kernels associated with resistance forms, 招待講演, [東京確率論セミナー](https://sites.google.com/view/tokyo-probability-seminar23/), 東京大学．
 

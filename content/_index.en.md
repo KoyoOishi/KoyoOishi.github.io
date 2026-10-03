@@ -24,13 +24,14 @@ E-mail: koishi+at+kurims.kyoto-u.ac.jp
 <details style="margin-bottom: 40px;">
 <summary><span style="font-size: 1.3em; font-weight: bold;">Previous Talks</span></summary>
 
-- 2026/6/11, Convergence rate estimates for semigroups and heat kernels associated with resistance forms, Invited, RIMS probability monthly seminar, RIMS．
+
+- 2026/8/19, Convergence rate estimates for semigroups and heat kernels associated with resistance forms, [Probability Young Summer Seminar](https://sites.google.com/view/yss2026), Ikoi no Mura Harima.
+
+- 2026/7/3, Convergence rates of stochastic processes on complex spaces, Science Co-creation Innovation Consortium, poster, Kyoto University.
 
 - 2026/3/3, Convergence rate estimates for semigroups and heat kernels associated with resistance forms, [Probability Early Spring Seminar](https://sites.google.com/view/prob-ess2025), Kyoto Sangyo University．
 
 - 2025/8/6, Killing of stochastic process associated with resistance form, [Probability Young Summer Seminar](https://sites.google.com/view/probability-yss/%E3%83%9B%E3%83%BC%E3%83%A0/2025%E5%B9%B4%E5%BA%A6), Omuta Heights．
-
-- 2026/7/3, Convergence rates of stochastic processes on complex spaces, Science Co-creation Innovation Consortium, poster, Kyoto University.
 
 
 </details>
@@ -38,9 +39,7 @@ E-mail: koishi+at+kurims.kyoto-u.ac.jp
 <details style="margin-bottom: 40px;">
 <summary><span style="font-size: 1.3em; font-weight: bold;">Upcomming Talks</span></summary>
 
-- 2026/8, Convergence rate estimates for semigroups and heat kernels associated with resistance forms, [Probability Young Summer Seminar](https://sites.google.com/view/yss2026), Ikoi no Mura Harima.
-
-- 2026/10, Convergence rate estimates for semigroups and heat kernels associated with resistance forms, Invited, [Stochastic Analysis on Large Scale Interacting Systems](https://sites.google.com/view/workshop-salsis/home/2026), University of Tokyo．
+- 2026/10/27, Quantitative homogenization of one-dimensional random walks, Invited, [Stochastic Analysis on Large Scale Interacting Systems](https://sites.google.com/view/workshop-salsis/home/2026), University of Tokyo．
 
 - 2026/11/2，Convergence rate estimates for semigroups and heat kernels associated with resistance forms, Invited, [Tokyo probability seminar](https://sites.google.com/view/tokyo-probability-seminar23/), University of Tokyo．
 
