@@ -24,6 +24,9 @@ E-mail: koishi+at+kurims.kyoto-u.ac.jp
 <details style="margin-bottom: 40px;">
 <summary><span style="font-size: 1.3em; font-weight: bold;">Previous Talks</span></summary>
 
+- 2026/10/27, Quantitative homogenization of one-dimensional random walks, Invited, [Stochastic Analysis on Large Scale Interacting Systems](https://sites.google.com/view/workshop-salsis/home/2026), University of Tokyo．
+
+- 2026/11/2，Convergence rate estimates for semigroups and heat kernels associated with resistance forms, Invited, [Tokyo probability seminar](https://sites.google.com/view/tokyo-probability-seminar23/), University of Tokyo．
 
 - 2026/8/19, Convergence rate estimates for semigroups and heat kernels associated with resistance forms, [Probability Young Summer Seminar](https://sites.google.com/view/yss2026), Ikoi no Mura Harima.
 
@@ -39,9 +42,10 @@ E-mail: koishi+at+kurims.kyoto-u.ac.jp
 <details style="margin-bottom: 40px;">
 <summary><span style="font-size: 1.3em; font-weight: bold;">Upcomming Talks</span></summary>
 
-- 2026/10/27, Quantitative homogenization of one-dimensional random walks, Invited, [Stochastic Analysis on Large Scale Interacting Systems](https://sites.google.com/view/workshop-salsis/home/2026), University of Tokyo．
+- 2026/12, Quantitative convergence of generalized one-dimensional diffusions, Probability synposium, Kyoto University.
 
-- 2026/11/2，Convergence rate estimates for semigroups and heat kernels associated with resistance forms, Invited, [Tokyo probability seminar](https://sites.google.com/view/tokyo-probability-seminar23/), University of Tokyo．
+- 2027/5, Quantitative convergence of generalized one-dimensional diffusions, inivited, NYU Shanghai-Kyoto-Waseda Young Probabilists Meeting, NYU Shanghai．
+
 
 </details>
 
