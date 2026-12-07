@@ -42,9 +42,12 @@ E-mail: koishi+at+kurims.kyoto-u.ac.jp
 <details style="margin-bottom: 40px;">
 <summary><span style="font-size: 1.3em; font-weight: bold;">Upcomming Talks</span></summary>
 
-- 2026/12/22, Quantitative convergence of generalized one-dimensional diffusions, Probability synposium, Kyoto University.
+- 2026/12/22, TBA, [Probability synposium](https://sites.google.com/view/2026-probability-symposium/), Kyoto University.
 
-- 2027/5, Quantitative convergence of generalized one-dimensional diffusions, inivited, NYU Shanghai-Kyoto-Waseda Young Probabilists Meeting, NYU Shanghai．
+
+- 2026/3, TBA, [Probability Early Spring Seminar](https://sites.google.com/kyoto-u.ac.jp/prob-ess2026), Kyoto University．
+
+- 2027/5, TBA, inivited, NYU Shanghai-Kyoto-Waseda Young Probabilists Meeting, NYU Shanghai．
 
 
 </details>
