@@ -24,9 +24,9 @@ E-mail: koishi+at+kurims.kyoto-u.ac.jp
 <details style="margin-bottom: 40px;">
 <summary><span style="font-size: 1.3em; font-weight: bold;">過去の講演</span></summary>
 
-- 2026/10/27，Quantitative homogenization of one-dimensional random walks，招待講演，[大規模相互作用系の確率解析](https://sites.google.com/view/workshop-salsis/home/2026)，東京大学．
-
 - 2026/11/2，Convergence rate estimates for semigroups and heat kernels associated with resistance forms，招待講演，[東京確率論セミナー](https://sites.google.com/view/tokyo-probability-seminar23/)，東京大学．
+
+- 2026/10/27，Quantitative homogenization of one-dimensional random walks，招待講演，[大規模相互作用系の確率解析](https://sites.google.com/view/workshop-salsis/home/2026)，東京大学．
 
 - 2026/8/19，Convergence rate estimates for semigroups and heat kernels associated with resistance forms，[確率論ヤングサマーセミナー](https://sites.google.com/view/yss2026)，いこいの村はりま．
 
