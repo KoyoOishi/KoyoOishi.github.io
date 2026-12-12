@@ -44,9 +44,9 @@ E-mail: koishi+at+kurims.kyoto-u.ac.jp
 <details style="margin-bottom: 40px;">
 <summary><span style="font-size: 1.3em; font-weight: bold;">今後の講演</span></summary>
 
-- 2026/12/22，TBA，[確率論シンポジウム](https://sites.google.com/view/2026-probability-symposium/)，京都大学．
+- 2026/12/22，Quantitative homogenization of one-dimensional random walks，[確率論シンポジウム](https://sites.google.com/view/2026-probability-symposium/)，京都大学．
 
-- 2027/2，TBA，[確率論早春セミナー](https://sites.google.com/kyoto-u.ac.jp/prob-ess2026)，京都大学．
+- 2027/2，Optimal heat kernel approximation on the Sierpinski gasekt，[確率論早春セミナー](https://sites.google.com/kyoto-u.ac.jp/prob-ess2026)，京都大学．
 
 - 2027/5，TBA，招待講演，NYU Shanghai-Kyoto-Waseda Young Probabilists Meeting，NYU Shanghai．
 
